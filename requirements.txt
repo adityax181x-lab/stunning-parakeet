@@ -1,2 +1,0 @@
-# 22.7+ is required for InlineKeyboardButton.style; 22.8 is the pinned release.
-python-telegram-bot==22.8
